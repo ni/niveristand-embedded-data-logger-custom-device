@@ -14,11 +14,11 @@ LabVIEW 2027
 
 ### Running the custom device
 
-- [VeriStand 2027 or later](https://www.ni.com/en-us/support/downloads/software-products/download.veristand.html) (VeriStand 2027 and later are built on .NET Core)
+- [VeriStand 2027](https://www.ni.com/en-us/support/downloads/software-products/download.veristand.html) (VeriStand 2027 is .NET Core based)
 
 ### Developing or building from source
 
-- [LabVIEW 2027 or later](https://www.ni.com/en-us/support/downloads/software-products/download.labview.html)
+- [LabVIEW 2027](https://www.ni.com/en-us/support/downloads/software-products/download.labview.html)
 - [LabVIEW Real-Time Module](https://www.ni.com/en-us/support/downloads/software-products/download.labview-real-time-module.html)
 - [VeriStand Custom Device Development Tools](https://github.com/ni/niveristand-custom-device-development-tools)
   - Install the latest package from the [release page](https://github.com/ni/niveristand-custom-device-development-tools/releases)
