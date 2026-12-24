@@ -42,7 +42,8 @@ stages:
       repoName: 'embedded_data_logger_custom_device'
       linuxExportFolders:
         - 'Embedded Data Logger'
-
+      linuxExportXmlFiles:
+        'Embedded Data Logger': 'Custom Device Embedded Data Logger.xml'
 
       packages:
         - controlFileName: 'control'
